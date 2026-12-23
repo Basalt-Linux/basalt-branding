@@ -1,0 +1,14 @@
+Source: basalt-branding
+Section: kde
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://gitlab.com/basalt-linux
+
+Package: basalt-branding
+Architecture: all
+Depends: ${misc:Depends}, hicolor-icon-theme
+Description: Basalt Linux logo and branding
+ Basalt Linux logo in all sizes, installed to the hicolor icon
+ theme so the panel app menu and About dialog show it.

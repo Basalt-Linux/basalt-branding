@@ -1,0 +1,6 @@
+debian/.debhelper/
+debian/basalt-branding/
+debian/*.substvars
+debian/debhelper-build-stamp
+debian/files
+debs/
